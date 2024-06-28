@@ -1,0 +1,3 @@
+
+![IMG-20240604-WA0077](https://github.com/Akshayajay03/EC-COUNCIL-CERTIFICATE/assets/173462653/7bf8e63f-d444-4a0c-aa25-11c81693c6c7)
+Welcome to the EC-COUNCIL-CERTIFICATE wiki!
